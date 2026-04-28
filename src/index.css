@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+  
+  --color-brand-primary: #5B684F;
+  --color-brand-accent: #71B445;
+  --color-surface-cream: #F9F9F7;
+  --color-surface-white: #FFFFFF;
+  --color-text-main: #1A1A1A;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-surface-cream text-text-main antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+.premium-card {
+  @apply bg-surface-white rounded-[32px] overflow-hidden transition-all duration-500 hover:shadow-xl hover:-translate-y-1;
+}
+
+.premium-button {
+  @apply rounded-xl px-8 py-3 font-medium transition-all duration-300 active:scale-95;
+}
+
+.premium-button-green {
+  @apply bg-brand-accent text-white hover:bg-brand-accent/90;
+}
+
+.premium-button-outline {
+  @apply border border-brand-primary text-brand-primary hover:bg-brand-primary hover:text-white;
+}
+
+.text-reveal {
+  @apply overflow-hidden;
+}
